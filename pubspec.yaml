@@ -1,0 +1,16 @@
+name: dskg_desktop
+description: Desktop app
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  # 8.x no longer builds on macOS against the Sentry Cocoa it pulls in (desktop CI test 2026-11-30); 10 needs Dart 3.12.
+  sentry_flutter: ^10.7.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
